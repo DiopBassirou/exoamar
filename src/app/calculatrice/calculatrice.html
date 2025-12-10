@@ -1,0 +1,43 @@
+<app-navbar/>
+<div class="row py-5">
+  <div class="col-6">
+    <div class="input-group mb-3">
+      <div class="input-group-prepend">
+        <span class="input-group-text" id="basic-addon1" >Nombre 1</span>
+      </div>
+      <input type="number" [(ngModel)]="a" class="form-control" aria-label="Nombre 1" aria-describedby="basic-addon1">
+    </div>
+  </div>
+  <div class="col-6">
+    <div class="input-group mb-3">
+      <div class="input-group-prepend">
+        <span class="input-group-text" id="basic-addon2">Nombre 2</span>
+      </div>
+      <input type="number" [(ngModel)]="b" class="form-control" aria-label="Nombre 2" aria-describedby="basic-addon2">
+    </div>
+  </div>
+</div>
+<div class="row">
+  <div class="col-12">
+    <div class="input-group mb-3">
+      <select class="custom-select" [(ngModel)]="operateur" id="inputGroupSelect01">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*"> *</option>
+        <option value="/"> / </option>
+      </select>
+    </div>
+  </div>
+</div>
+<div class="row">
+  <div class="col-12">
+    <div class="input-group mb-3">
+      <div class="input-group-prepend">
+        <button  type="button" (click)="calculer()">
+        <span class="input-group-text" id="basic-addon3">Résultat</span>
+        </button>
+      </div>
+      <input type="number" class="form-control" value="{{calculer()}}" aria-label="Résultat" aria-describedby="basic-addon3">
+    </div>
+  </div>
+</div>
